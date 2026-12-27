@@ -1,0 +1,4 @@
+# Sample virus signature file
+# Format: VirusName,SHA256_HASH
+# The following is the SHA-256 of an empty file (harmless). Create an empty file to test quarantine.
+TestEmptyFile,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855

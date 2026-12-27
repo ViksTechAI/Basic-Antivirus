@@ -1,0 +1,10 @@
+# Compiled Java files
+out/
+*.class
+
+# Local quarantine & logs
+quarantine/
+data/scan_history.txt
+
+# VS Code settings
+.vscode/
